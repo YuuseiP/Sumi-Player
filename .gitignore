@@ -28,3 +28,15 @@ Thumbs.db
 /歌手问题汇报_*/
 /artist-classification/output/
 /artist-classification/semantic/input/
+
+# agent-docs：给 agent 读的文档不进主仓库（版本在 .agentdocs.git）
+/AGENTS.md
+/CLAUDE.md
+/GEMINI.md
+/docs/
+/.agents/
+/.agentdocs.git/
+/.claude/
+
+# agent-docs：给 agent 读的文档不进主仓库（版本在 .agentdocs.git）
+/.codex/hooks.json
